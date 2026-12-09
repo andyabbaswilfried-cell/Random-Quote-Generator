@@ -126,13 +126,11 @@ console.log(currentAuthor)
 
 function displayRandomQuote() {
     const randomIndex = Math.floor(Math.random()*quotes.length);
-    
     const selectedQuote= quotes[randomIndex];
     currentQuote.textContent= selectedQuote.quote;
     currentAuthor.textContent= selectedQuote.author;
 }
 displayRandomQuote()
-
 const getQuoteButton =document.querySelector("button");
 getQuoteButton.addEventListener("click",()=>{
    displayRandomQuote()
